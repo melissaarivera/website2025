@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Hello World!</h1>
+    <!--inline way of changing style of a line-->
+    <h2 style="color": blue;font-size: 24px;>"Hi!</h2>
+    <h3>A subtitle</h3>
+
+    <button id = "navigateButton">Go to another page</button>
+    <script>
+        const navigateButton = document.getElementById('navigateButton')
+        navigateButton.addEventListener('click', function(){
+            window.location.href = "test.html";
+        })
+    </script>
+
+
+    <!-- p tag is different from the others bc it has a name-->
+    <p id = 'main'>My name is Melissa</p>
+    <!-- making this a class-->
+    <p class = "A">Today is a <b>good</b> day.</p>
+    <p>Ok</p>
+
+    <a href="https://www.northeastern.edu">Check my website</a> <!--needs to have httsp:// otherwise will look for a local file-->
+
+    <ul> <!-- bullet list:-->
+        <li>Work</li>
+        <li>work</li>
+    </ul>
+<!-- insert an image -->
+    <img src="https://en.wikipedia.org/wiki/Outer_space" alt=""> <!-- copy image address for src-->
+    
+    
+    
+</body>
+</html>
